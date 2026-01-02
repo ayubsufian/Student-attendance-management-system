@@ -149,6 +149,95 @@ CI: CI-003
 
 ---
 
+---
+
+## CR-004: Enhance UI Styling
+
+**Status:** Proposed  
+**Priority:** Low  
+**Assigned To:** Developer  
+**Date Created:** 2024-01-15
+
+### Description
+Enhance the overall UI styling across all components to improve visual consistency and user experience.
+
+### Rationale
+Current UI may lack consistency. Improving styling will make the application more professional and user-friendly.
+
+### Affected Configuration Items
+- **CI-001**: `src/components/Login.jsx`
+- **CI-002**: `src/components/Dashboard.jsx`
+- **CI-003**: `src/components/Attendance.jsx`
+- **CI-004**: `src/App.jsx`
+
+### Proposed Changes
+1. Improve color scheme consistency
+2. Enhance spacing and padding
+3. Add better visual hierarchy
+4. Improve button styling
+
+### Implementation Steps
+1. Update CSS/styling across components
+2. Ensure consistent design language
+3. Test visual appearance
+
+### Commit Message Format
+```
+feat(ui): Enhance UI styling across components
+
+- Improve overall design consistency
+- Add better color scheme
+- Enhance component spacing
+
+CR: CR-004
+CIs: CI-001, CI-002, CI-003, CI-004
+```
+
+---
+
+## CR-005: Add Input Validation
+
+**Status:** Proposed  
+**Priority:** High  
+**Assigned To:** Developer  
+**Date Created:** 2024-01-15
+
+### Description
+Add comprehensive input validation to forms to prevent invalid data entry and improve user experience.
+
+### Rationale
+Input validation helps prevent errors and provides better user feedback before submission.
+
+### Affected Configuration Items
+- **CI-001**: `src/components/Login.jsx`
+- **CI-003**: `src/components/Attendance.jsx`
+
+### Proposed Changes
+1. Add form validation rules
+2. Display validation errors
+3. Prevent submission of invalid data
+4. Improve error messaging
+
+### Implementation Steps
+1. Add validation functions
+2. Update form components with validation
+3. Display validation errors
+4. Test with various inputs
+
+### Commit Message Format
+```
+feat(validation): Add input validation
+
+- Add form validation rules
+- Improve error handling
+- Enhance user feedback
+
+CR: CR-005
+CIs: CI-001, CI-003
+```
+
+---
+
 ## Change Request Summary
 
 | CR ID | Title | Status | CI Affected | Priority |
@@ -156,6 +245,8 @@ CI: CI-003
 | CR-001 | Improve Login Error Message | Proposed | CI-001 | Medium |
 | CR-002 | Add Logout Button | Proposed | CI-002 | High |
 | CR-003 | Improve Attendance Confirmation | Proposed | CI-003 | Medium |
+| CR-004 | Enhance UI Styling | Proposed | CI-001, CI-002, CI-003, CI-004 | Low |
+| CR-005 | Add Input Validation | Proposed | CI-001, CI-003 | High |
 
 ## Change Request Workflow
 
