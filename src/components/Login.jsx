@@ -5,6 +5,7 @@ import React, { useState } from 'react';
  * CI-ID: CI-001
  * Description: Handles user authentication with username and password
  * Version: 1.0
+ * Feature Branch: feature-login
  */
 function Login({ onLogin }) {
   const [username, setUsername] = useState('');
