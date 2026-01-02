@@ -21,7 +21,7 @@ function Login({ onLogin }) {
     if (username === 'admin' && password === 'admin123') {
       onLogin(username);
     } else {
-      setError('Invalid username or password');
+      setError('Login failed. Please check your username and password.');
     }
   };
 
@@ -51,20 +51,32 @@ function Login({ onLogin }) {
           />
         </div>
         {error && (
-          <div style={{ 
-            color: '#721c24', 
-            backgroundColor: '#f8d7da', 
-            border: '1px solid #f5c6cb',
-            padding: '12px',
-            borderRadius: '4px',
-            marginBottom: '15px',
-            fontSize: '14px',
-            fontWeight: '500'
-          }}>
+          <div
+            style={{
+              color: '#721c24',
+              backgroundColor: '#f8d7da',
+              border: '1px solid #f5c6cb',
+              padding: '12px',
+              borderRadius: '4px',
+              marginBottom: '15px',
+              fontSize: '14px',
+              fontWeight: '500',
+            }}
+          >
             ⚠️ {error}
           </div>
         )}
-        <button type="submit" style={{ width: '100%', padding: '10px', backgroundColor: '#4CAF50', color: 'white', border: 'none', cursor: 'pointer' }}>
+        <button
+          type="submit"
+          style={{
+            width: '100%',
+            padding: '10px',
+            backgroundColor: '#4CAF50',
+            color: 'white',
+            border: 'none',
+            cursor: 'pointer',
+          }}
+        >
           Login
         </button>
       </form>
@@ -76,4 +88,3 @@ function Login({ onLogin }) {
 }
 
 export default Login;
-
