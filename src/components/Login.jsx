@@ -50,7 +50,20 @@ function Login({ onLogin }) {
             style={{ width: '100%', padding: '8px', marginTop: '5px' }}
           />
         </div>
-        {error && <div style={{ color: 'red', marginBottom: '10px' }}>{error}</div>}
+        {error && (
+          <div style={{ 
+            color: '#721c24', 
+            backgroundColor: '#f8d7da', 
+            border: '1px solid #f5c6cb',
+            padding: '12px',
+            borderRadius: '4px',
+            marginBottom: '15px',
+            fontSize: '14px',
+            fontWeight: '500'
+          }}>
+            ⚠️ {error}
+          </div>
+        )}
         <button type="submit" style={{ width: '100%', padding: '10px', backgroundColor: '#4CAF50', color: 'white', border: 'none', cursor: 'pointer' }}>
           Login
         </button>
