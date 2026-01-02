@@ -1,0 +1,34 @@
+{
+  "attendanceRecords": [
+    {
+      "id": "ATT-001",
+      "studentName": "John Doe",
+      "status": "Present",
+      "date": "2024-01-15",
+      "timestamp": "2024-01-15T09:30:00Z",
+      "markedBy": "admin"
+    },
+    {
+      "id": "ATT-002",
+      "studentName": "Jane Smith",
+      "status": "Present",
+      "date": "2024-01-15",
+      "timestamp": "2024-01-15T09:32:00Z",
+      "markedBy": "admin"
+    },
+    {
+      "id": "ATT-003",
+      "studentName": "Bob Johnson",
+      "status": "Absent",
+      "date": "2024-01-15",
+      "timestamp": "2024-01-15T09:35:00Z",
+      "markedBy": "admin"
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2024-01-15T09:35:00Z",
+    "totalRecords": 3,
+    "version": "1.0"
+  }
+}
+
