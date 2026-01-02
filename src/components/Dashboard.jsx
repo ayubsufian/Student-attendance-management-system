@@ -5,6 +5,7 @@ import React from 'react';
  * CI-ID: CI-002
  * Description: Main dashboard with navigation to attendance and logout
  * Version: 1.0
+ * Feature Branch: feature-dashboard
  */
 function Dashboard({ user, onMarkAttendance, onLogout }) {
   return (
